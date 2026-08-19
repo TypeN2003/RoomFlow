@@ -1,0 +1,220 @@
+{
+  "currentUser": {
+    "id": "u001",
+    "name": "ณัฐพล ใจดี",
+    "email": "nattapon.j@company.com",
+    "department": "Marketing",
+    "role": "employee",
+    "avatarUrl": "/avatars/u001.png",
+    "settings": {
+      "theme": "light",
+      "emailNotification": true,
+      "inAppNotification": true
+    }
+  },
+  "rooms": [
+    {
+      "id": "r001",
+      "name": "ห้องมรกต (Emerald)",
+      "floor": 3,
+      "capacity": 8,
+      "equipment": ["Projector", "Whiteboard", "Video Conference", "Wi-Fi"],
+      "status": "available",
+      "imageUrl": "/rooms/r001.jpg",
+      "color": "#10B981",
+      "description": "ห้องประชุมขนาดกลาง เหมาะสำหรับการระดมความคิดและประชุมทีมงาน มีกระดานไวท์บอร์ดและระบบวิดีโอคอนเฟอเรนซ์ครบครัน"
+    },
+    {
+      "id": "r002",
+      "name": "ห้องไพลิน (Sapphire)",
+      "floor": 5,
+      "capacity": 20,
+      "equipment": ["Projector", "Sound System", "Video Conference", "Wireless Mic", "Smart TV"],
+      "status": "occupied",
+      "imageUrl": "/rooms/r002.jpg",
+      "color": "#3B82F6",
+      "description": "ห้องประชุมใหญ่สำหรับประชุมผู้บริหาร สัมมนาภายใน หรือการนำเสนองานระดับแผนก พร้อมระบบเครื่องเสียงและไมโครโฟนไร้สาย"
+    },
+    {
+      "id": "r003",
+      "name": "ห้องบุษราคัม (Topaz)",
+      "floor": 2,
+      "capacity": 4,
+      "equipment": ["Whiteboard", "Wi-Fi", "Monitor 55\""],
+      "status": "available",
+      "imageUrl": "/rooms/r003.jpg",
+      "color": "#F59E0B",
+      "description": "ห้องขนาดกะทัดรัด (Huddle Room) เหมาะสำหรับการคุยงานด่วน 1-on-1 หรือการประชุมแบบไม่เป็นทางการ"
+    },
+    {
+      "id": "r004",
+      "name": "ห้องเพชร (Diamond)",
+      "floor": 5,
+      "capacity": 12,
+      "equipment": ["Projector", "Video Conference", "Sound System", "Digital Whiteboard"],
+      "status": "maintenance",
+      "imageUrl": "/rooms/r004.jpg",
+      "color": "#8B5CF6",
+      "description": "ห้องประชุมพรีเมียม วิวเมืองมุมกว้าง เหมาะสำหรับต้อนรับลูกค้าคนสำคัญและการประชุมสำคัญ (กำลังปิดปรับปรุงระบบเสียง)"
+    },
+    {
+      "id": "r005",
+      "name": "ห้องทับทิม (Ruby)",
+      "floor": 4,
+      "capacity": 10,
+      "equipment": ["Projector", "Whiteboard", "Video Conference", "Coffee Station"],
+      "status": "available",
+      "imageUrl": "/rooms/r005.jpg",
+      "color": "#EF4444",
+      "description": "ห้องประชุมโทนอบอุ่น พร้อมมุมกาแฟและของว่างในห้อง เหมาะสำหรับการประชุมลูกค้าระยะยาว"
+    },
+    {
+      "id": "r006",
+      "name": "ห้องหยก (Jade)",
+      "floor": 3,
+      "capacity": 30,
+      "equipment": ["Projector", "Sound System", "Video Conference", "Dual Screen", "Stage Mic"],
+      "status": "available",
+      "imageUrl": "/rooms/r006.jpg",
+      "color": "#14B8A6",
+      "description": "ห้องประชุมสไตล์เธียเตอร์/ห้องอบรมสัมมนาขนาดใหญ่ รองรับการเทรนนิ่งและการประชุม Townhall ย่อย"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "b001",
+      "roomId": "r001",
+      "userId": "u001",
+      "organizerName": "ณัฐพล ใจดี",
+      "department": "Marketing",
+      "title": "ประชุมทีมการตลาด Q3",
+      "date": "2026-08-20",
+      "startTime": "10:00",
+      "endTime": "11:30",
+      "attendees": 6,
+      "status": "upcoming",
+      "note": "เตรียมสไลด์นำเสนอผลงานและแผนแคมเปญใหม่"
+    },
+    {
+      "id": "b002",
+      "roomId": "r002",
+      "userId": "u002",
+      "organizerName": "สมศักดิ์ วงศ์สวัสดิ์",
+      "department": "Human Resources",
+      "title": "Interview รอบสัมภาษณ์ Senior Frontend Engineer",
+      "date": "2026-08-19",
+      "startTime": "14:00",
+      "endTime": "15:00",
+      "attendees": 3,
+      "status": "completed",
+      "note": "สัมภาษณ์แบบ Onsite + Hybrid กับทีมสิงคโปร์"
+    },
+    {
+      "id": "b003",
+      "roomId": "r003",
+      "userId": "u001",
+      "organizerName": "ณัฐพล ใจดี",
+      "department": "Marketing",
+      "title": "Sync งานด่วนกับ Designer",
+      "date": "2026-08-18",
+      "startTime": "09:00",
+      "endTime": "09:30",
+      "attendees": 2,
+      "status": "cancelled",
+      "note": "ยกเลิกเนื่องจากติดภารกิจประชุมด่วนกับลูกค้า"
+    },
+    {
+      "id": "b004",
+      "roomId": "r001",
+      "userId": "u003",
+      "organizerName": "พิมพา ศรีรัตน์",
+      "department": "Product",
+      "title": "Sprint Planning #24",
+      "date": "2026-08-19",
+      "startTime": "09:30",
+      "endTime": "11:00",
+      "attendees": 8,
+      "status": "completed",
+      "note": "จัดสรรงานและประเมิน Story Points สำหรับ Sprint หน้า"
+    },
+    {
+      "id": "b005",
+      "roomId": "r002",
+      "userId": "u001",
+      "organizerName": "ณัฐพล ใจดี",
+      "department": "Marketing",
+      "title": "Townhall แผนกการตลาดและประชาสัมพันธ์",
+      "date": "2026-08-21",
+      "startTime": "13:30",
+      "endTime": "15:30",
+      "attendees": 18,
+      "status": "upcoming",
+      "note": "ต้องการไมโครโฟนไร้สาย 2 ตัว และเครื่องฉายโปรเจกเตอร์"
+    },
+    {
+      "id": "b006",
+      "roomId": "r005",
+      "userId": "u004",
+      "organizerName": "กิตติพงษ์ สุขเกษม",
+      "department": "Sales",
+      "title": "เจรจาสัญญา Partner ประจำปี 2026",
+      "date": "2026-08-22",
+      "startTime": "10:00",
+      "endTime": "12:00",
+      "attendees": 7,
+      "status": "upcoming",
+      "note": "ลูกค้าจากบริษัทคู่ค้าเข้าพบ เตรียมอาหารว่างและเครื่องดื่ม"
+    },
+    {
+      "id": "b007",
+      "roomId": "r006",
+      "userId": "u005",
+      "organizerName": "อารียา ธนกิจ",
+      "department": "Engineering",
+      "title": "Workshop: Cloud Architecture & Security",
+      "date": "2026-08-23",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "attendees": 25,
+      "status": "upcoming",
+      "note": "อบรมเชิงปฏิบัติการสำหรับทีมพัฒนาซอฟต์แวร์"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "n001",
+      "userId": "u001",
+      "type": "upcoming",
+      "message": "การประชุม 'ประชุมทีมการตลาด Q3' จะเริ่มในอีก 30 นาที",
+      "timestamp": "2026-08-20T09:30:00+07:00",
+      "isRead": false,
+      "linkToBookingId": "b001"
+    },
+    {
+      "id": "n002",
+      "userId": "u001",
+      "type": "cancelled",
+      "message": "การจองห้องบุษราคัม วันที่ 18 ส.ค. ถูกยกเลิกแล้ว",
+      "timestamp": "2026-08-18T08:45:00+07:00",
+      "isRead": true,
+      "linkToBookingId": "b003"
+    },
+    {
+      "id": "n003",
+      "userId": "u001",
+      "type": "system",
+      "message": "ห้องเพชรปิดปรับปรุงชั่วคราวถึงวันที่ 25 ส.ค.",
+      "timestamp": "2026-08-17T12:00:00+07:00",
+      "isRead": false
+    },
+    {
+      "id": "n004",
+      "userId": "u001",
+      "type": "new_booking",
+      "message": "การจอง 'Townhall แผนกการตลาดและประชาสัมพันธ์' สำเร็จแล้ว",
+      "timestamp": "2026-08-17T16:20:00+07:00",
+      "isRead": true,
+      "linkToBookingId": "b005"
+    }
+  ]
+}

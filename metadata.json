@@ -1,0 +1,6 @@
+{
+  "name": "RoomFlow — ระบบจองห้องประชุม",
+  "description": "เว็บแอปพลิเคชันสำหรับให้พนักงานค้นหา จอง และจัดการการใช้งานห้องประชุมได้อย่างสะดวก รวดเร็ว และไม่ซ้ำซ้อน",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
